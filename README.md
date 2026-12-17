@@ -4,7 +4,7 @@ Files for the program are sitting in the ElevatorDistance Folder, also is the na
 here are the build/run instructions.
 
 This is a Cmake project, so please do as follows below from the top director of the repo.
-*Note: If the user is confident, you can run this through native MSVC or G++ respectively, but I will ommit those instructions*
+*Note: If the user is confident, you can run this through native MSVC or G++ respectively, but I will omit those instructions*
 
 Building:
 cmake -B build -DCMAKE_BUILD_TYPE=Release
